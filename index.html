@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f3e9d8" />
+  <title>Amal &amp; Samrin · Wedding Invitation</title>
+  <meta name="description" content="With the blessings of our families, Amal &amp; Samrin request the pleasure of your company at their Wedding Reception on Sunday, 27 December 2026 at Malhar Bhoomi, Pantheerankavu, Calicut." />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Amal &amp; Samrin · Wedding Invitation" />
+  <meta property="og:description" content="Wedding Reception · Sunday, 27 December 2026 · 5:00 PM onwards · Malhar Bhoomi, Pantheerankavu, Calicut" />
+  <!-- After deploying, replace with the full URL, e.g. https://your-site.vercel.app/assets/og.jpg -->
+  <meta property="og:image" content="assets/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="preload" as="font" href="assets/fonts/GreatVibes-Regular.woff2" type="font/woff2" crossorigin />
+  <link rel="preload" as="image" href="assets/background.webp" type="image/webp" />
+  <link rel="preload" as="image" href="assets/chandelier.webp" type="image/webp" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true"></div>
+
+  <main class="invite" id="invite">
+    <div class="book" id="book">
+
+      <!-- ═══════════════ PAGE 2 · WEDDING DETAILS (sits beneath page 1) ═══════════════ -->
+      <section class="page page--details" id="page2" aria-label="Wedding details" aria-hidden="true" inert>
+        <div class="details-bg" aria-hidden="true"></div>
+        <div class="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="turn-shade" aria-hidden="true"></div>
+
+        <button class="btn-back" id="btnBack" type="button" aria-label="Back to invitation">
+          <span aria-hidden="true">‹</span> Back
+        </button>
+
+        <div class="details-scroll">
+          <div class="details">
+            <picture class="rv divider divider--top" style="--i:0">
+              <source srcset="assets/divider.webp" type="image/webp" />
+              <img src="assets/divider.png" alt="" width="1000" height="162" />
+            </picture>
+
+            <p class="rv kicker" style="--i:1">With the blessings of our families</p>
+
+            <div class="family rv" style="--i:2">
+              <h2 class="family__name"><span class="cap">A</span>mal <span class="cap">A</span>mmattikkas</h2>
+              <p class="family__house">Ammattikkas House</p>
+              <p class="family__label">Son of</p>
+              <p class="family__line">PK Abdul Jabbar &amp; Rahmath K</p>
+              <p class="family__label">Grandson of</p>
+              <p class="family__line">Late Abdurahimankutty Kayakkal &amp;<br />Late Ibrahim Haji Nandi</p>
+            </div>
+
+            <p class="rv family-amp" style="--i:3" aria-label="and">&amp;</p>
+
+            <div class="family rv" style="--i:4">
+              <h2 class="family__name">Fathima Samrin</h2>
+              <p class="family__house">Vadakanethil (Excel)</p>
+              <p class="family__label">Daughter of</p>
+              <p class="family__line">Shamsudeen &amp; Joonu Shamsudeen</p>
+              <p class="family__label">Granddaughter of</p>
+              <p class="family__line">VM Ibrahimkutty Haji &amp; Late CK Ibrahim</p>
+            </div>
+
+            <picture class="rv divider divider--mid" style="--i:5">
+              <source srcset="assets/divider.webp" type="image/webp" />
+              <img src="assets/divider.png" alt="" width="1000" height="162" />
+            </picture>
+
+            <div class="events rv" style="--i:6">
+              <div class="event">
+                <h3 class="event__title">Nikah Ceremony</h3>
+                <p class="event__date">24 December 2026</p>
+                <p class="event__time">5:00 PM</p>
+                <p class="event__venue">CIAL Convention Center</p>
+              </div>
+              <span class="events__rule" aria-hidden="true"></span>
+              <div class="event">
+                <h3 class="event__title">Wedding Reception</h3>
+                <p class="event__date">27 December 2026</p>
+                <p class="event__time">5:00 PM onwards</p>
+                <p class="event__venue">Malhar Bhoomi,<br />Pantheerankavu, Calicut</p>
+              </div>
+            </div>
+
+            <div class="rv" style="--i:7">
+              <a class="btn-gold btn-gold--sm"
+                 href="https://maps.google.com/?q=Malhar+Bhoomi+Pantheerankavu+Calicut"
+                 target="_blank" rel="noopener">Get Directions</a>
+            </div>
+
+            <div class="countdown rv" style="--i:8" id="countdown" aria-live="off">
+              <div class="countdown__grid" id="cdGrid">
+                <div class="cd"><span class="cd__num" data-unit="d">00</span><span class="cd__lbl">Days</span></div>
+                <span class="cd__sep" aria-hidden="true"></span>
+                <div class="cd"><span class="cd__num" data-unit="h">00</span><span class="cd__lbl">Hours</span></div>
+                <span class="cd__sep" aria-hidden="true"></span>
+                <div class="cd"><span class="cd__num" data-unit="m">00</span><span class="cd__lbl">Minutes</span></div>
+                <span class="cd__sep" aria-hidden="true"></span>
+                <div class="cd"><span class="cd__num" data-unit="s">00</span><span class="cd__lbl">Seconds</span></div>
+              </div>
+              <p class="countdown__done" id="cdDone" hidden>The celebration has begun · Alhamdulillah</p>
+            </div>
+
+            <div class="candles rv" style="--i:9">
+              <picture>
+                <source srcset="assets/flowers.webp" type="image/webp" />
+                <img src="assets/flowers.png" alt="White roses and lit candles" width="900" height="380" loading="eager" />
+              </picture>
+              <span class="flame" style="--x:54.4%;--y:23.7%;--d:0s"></span>
+              <span class="flame" style="--x:70.6%;--y:7.9%;--d:-.7s"></span>
+              <span class="flame" style="--x:65%;--y:46.6%;--d:-1.3s"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════ PAGE 1 · MAIN INVITATION ═══════════════ -->
+      <section class="page page--cover is-active" id="page1" aria-label="Wedding invitation">
+        <!-- The stage keeps the arch artwork's exact proportions, so every element lines up with it on any screen -->
+        <div class="stage">
+          <div class="cover-glow" aria-hidden="true"></div>
+          <span class="lantern-glow" aria-hidden="true"></span>
+
+          <div class="chandelier" aria-hidden="true">
+            <picture>
+              <source srcset="assets/chandelier.webp" type="image/webp" />
+              <img src="assets/chandelier.png" alt="" width="640" height="646" />
+            </picture>
+          </div>
+
+          <div class="cover">
+            <p class="rv bismillah" style="--i:0" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+            <p class="rv kicker kicker--cover" style="--i:1">The Wedding of</p>
+
+            <h1 class="names">
+              <span class="rv name" style="--i:2"><span class="cap">A</span>mal</span>
+              <span class="rv amp" style="--i:3">&amp;</span>
+              <span class="rv name" style="--i:4">Samrin</span>
+            </h1>
+
+            <picture class="rv divider divider--cover" style="--i:5">
+              <source srcset="assets/divider.webp" type="image/webp" />
+              <img src="assets/divider.png" alt="" width="1000" height="162" />
+            </picture>
+
+            <p class="rv request" style="--i:6">We request the pleasure of your company<br />at our Wedding Reception</p>
+
+            <div class="rv when" style="--i:7">
+              <p class="when__day">Sunday</p>
+              <p class="when__date">27 December 2026</p>
+              <p class="when__time">5:00 PM Onwards</p>
+            </div>
+
+            <div class="rv where" style="--i:8">
+              <p class="where__venue">Malhar Bhoomi</p>
+              <p class="where__place">Pantheerankavu, Calicut</p>
+            </div>
+          </div>
+
+          <div class="cta">
+            <div class="rv" style="--i:9"><button class="btn-gold" id="btnDetails" type="button">View Details</button></div>
+          </div>
+        </div>
+        <div class="turn-shade" aria-hidden="true"></div>
+      </section>
+    </div>
+
+    <canvas class="dust" id="dust" aria-hidden="true"></canvas>
+
+    <button class="btn-music" id="btnMusic" type="button" aria-pressed="false" aria-label="Play background music">
+      <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    </button>
+  </main>
+
+  <audio id="music" src="assets/music.mp3" preload="none" loop></audio>
+  <script src="script.js" defer></script>
+</body>
+</html>
